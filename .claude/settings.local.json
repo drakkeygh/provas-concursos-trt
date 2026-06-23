@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "mcp__Claude_in_Chrome__navigate",
+      "PowerShell(gh --version)",
+      "PowerShell(gh auth status)",
+      "PowerShell(where.exe gh 2>&1; Get-ChildItem \"C:\\\\Program Files\\\\GitHub CLI\" -ErrorAction SilentlyContinue; Get-ChildItem \"$env:LOCALAPPDATA\\\\Programs\\\\GitHub CLI\" -ErrorAction SilentlyContinue)"
+    ]
+  }
+}
